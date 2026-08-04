@@ -1,16 +1,186 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-<meta name="robots" content="noindex, nofollow">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio — Designer & CG Artist</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Designer & Computer Graphics Artist</title>
+    <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero__container">
+            <div class="hero__image-wrapper">
+                <div
+                class="hero__image"
+                style="background-image: url('photos/profile.jpg');"
+                aria-label="Designer portrait photo"
+                title="Profile photo"
+            ></div>
+            <div class="hero__image-accent"></div>
+        </div>
+        <div class="hero__text">
+            <p class="hero__greeting">Hello, I'm</p>
+            <h1 class="hero__title">A Designer<br>&amp; Computer Graphics Artist</h1>
+            <p class="hero__description">
+                I bring ideas to life through thoughtful design and expressive computer graphics.
+                I generate creative <strong>concepts</strong>, craft detailed <strong>textures for 3D models</strong>,
+                produce captivating <strong>2D motion design</strong>, and create cohesive
+                <strong>visual identities</strong> across digital and print. From the first sketch to
+                the final pixel, I shape visuals that resonate and inspire.
+            </p>
+            <a href="#portfolio" class="hero__cta">View my work</a>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== PORTFOLIO SECTION ==================== -->
+<section class="portfolio" id="portfolio">
+    <div class="portfolio__container">
+        <h2 class="portfolio__heading">Selected Projects</h2>
+
+        <!-- Filter Tags -->
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-tag filter-tag--active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-tag" data-filter="textures-for-3d" role="tab" aria-selected="false">Textures for 3D</button>
+            <button class="filter-tag" data-filter="motion-graphics" role="tab" aria-selected="false">Motion Graphics</button>
+            <button class="filter-tag" data-filter="concept" role="tab" aria-selected="false">Concept</button>
+            <button class="filter-tag" data-filter="web-design" role="tab" aria-selected="false">Web Design</button>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="project-grid" id="projectGrid">
+
+            <!-- Project 1: Textures for 3D -->
+            <article class="project-card" data-id="1" data-category="textures-for-3d" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-1.jpg'); background-color: #c4b5a5;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Textures for 3D</span>
+                    <h3 class="project-card__title">Worn Stone &amp; Moss</h3>
+                    <p class="project-card__excerpt">Procedural texture set for ancient ruins environment.</p>
+                </div>
+            </article>
+
+            <!-- Project 2: Motion Graphics -->
+            <article class="project-card" data-id="2" data-category="motion-graphics" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-2.jpg'); background-color: #b8a9c9;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Motion Graphics</span>
+                    <h3 class="project-card__title">Liquid Transitions</h3>
+                    <p class="project-card__excerpt">Fluid 2D animation loop for a music festival opener.</p>
+                </div>
+            </article>
+
+            <!-- Project 3: Concept -->
+            <article class="project-card" data-id="3" data-category="concept" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-3.jpg'); background-color: #bcc8d4;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Concept</span>
+                    <h3 class="project-card__title">Aetherborne</h3>
+                    <p class="project-card__excerpt">Character &amp; world concept for a floating-island fantasy IP.</p>
+                </div>
+            </article>
+
+            <!-- Project 4: Web Design -->
+            <article class="project-card" data-id="4" data-category="web-design" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-4.jpg'); background-color: #d5d5d5;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Web Design</span>
+                    <h3 class="project-card__title">Atelier Mono</h3>
+                    <p class="project-card__excerpt">Minimalist portfolio site for a fine art photographer.</p>
+                </div>
+            </article>
+
+            <!-- Project 5: Textures for 3D -->
+            <article class="project-card" data-id="5" data-category="textures-for-3d" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-5.jpg'); background-color: #c2a78d;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Textures for 3D</span>
+                    <h3 class="project-card__title">Oxidized Copper</h3>
+                    <p class="project-card__excerpt">PBR material with hand-painted verdigris details for architectural viz.</p>
+                </div>
+            </article>
+
+            <!-- Project 6: Motion Graphics -->
+            <article class="project-card" data-id="6" data-category="motion-graphics" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-6.jpg'); background-color: #d4a9a9;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Motion Graphics</span>
+                    <h3 class="project-card__title">Pulse Infographics</h3>
+                    <p class="project-card__excerpt">Animated data visualization for a fintech explainer video.</p>
+                </div>
+            </article>
+
+            <!-- Project 7: Concept -->
+            <article class="project-card" data-id="7" data-category="concept" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-7.jpg'); background-color: #a8b8c4;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Concept</span>
+                    <h3 class="project-card__title">Neon Bazaar</h3>
+                    <p class="project-card__excerpt">Cyberpunk marketplace environment design with keyframe illustrations.</p>
+                </div>
+            </article>
+
+            <!-- Project 8: Web Design -->
+            <article class="project-card" data-id="8" data-category="web-design" tabindex="0">
+                <div class="project-card__image" style="background-image: url('photos/project-8.jpg'); background-color: #e0ddd8;"></div>
+                <div class="project-card__body">
+                    <span class="project-card__category">Web Design</span>
+                    <h3 class="project-card__title">Ceramica Studio</h3>
+                    <p class="project-card__excerpt">E-commerce design for an artisanal pottery brand.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer" id="contact">
+    <div class="footer__container">
+        <p class="footer__heading">Let's connect</p>
+        <div class="footer__links">
+            <a href="https://t.me/yourusername" class="footer__link" target="_blank" rel="noopener noreferrer">
+                <svg class="footer__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21.2 3.1L2.7 10.8c-.7.3-.7 1.2.1 1.4l4.6 1.5 1.8 5.5c.2.6 1 .7 1.4.3l2.6-2.9 4.7 3.5c.5.4 1.2.2 1.4-.4l3.5-15.2c.2-.7-.5-1.3-1.2-1l-.1.1z"/>
+                    <path d="M8.5 13.5l5.3 5.2-1.1-6.8 7.6-6.9"/>
+                </svg>
+                Telegram
+            </a>
+            <a href="mailto:hello@yourdomain.com" class="footer__link">
+                <svg class="footer__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                    <path d="M22 4L12 13 2 4"/>
+                </svg>
+                hello@yourdomain.com
+            </a>
+        </div>
+        <p class="footer__copy">&copy; 2026 — Designer &amp; Computer Graphics Artist</p>
+    </div>
+</footer>
+
+<!-- ==================== PROJECT DETAIL MODAL ==================== -->
+<div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal__close" id="modalClose" aria-label="Close project details">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+        <div class="modal__image" id="modalImage" style="background-color: #d5d5d5;"></div>
+        <div class="modal__content">
+            <span class="modal__category" id="modalCategory"></span>
+            <h3 class="modal__title" id="modalTitle"></h3>
+            <p class="modal__description" id="modalDescription"></p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
 </html>
